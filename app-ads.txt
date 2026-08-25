@@ -1,3 +1,7 @@
+# My Direct AdMob Account
+google.com, pub-2366154365261085, DIRECT, f08c47fec0942fa0
+
+# Resellers & Third-Party Networks
 anzu.io, 691e95644e633a6eee2567ee, RESELLER
 
 appads.in, 106246, RESELLER
