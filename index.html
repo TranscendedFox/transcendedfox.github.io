@@ -38,6 +38,18 @@
   .video.wide{max-width:760px;aspect-ratio:16/9}
   .item-card{text-align:center}
   .item-card img{width:96px;height:96px;object-fit:contain;display:block;margin:0 auto 12px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.5))}
+  .hero-games{display:flex;justify-content:center;gap:28px;margin-top:36px;flex-wrap:wrap}
+  .hero-games a{display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--muted);font-size:.9rem;font-weight:600}
+  .hero-games a:hover{color:var(--text);text-decoration:none}
+  .hero-games img{width:96px;height:96px;border-radius:22px;box-shadow:0 8px 24px rgba(0,0,0,.45);transition:transform .15s}
+  .hero-games a:hover img{transform:translateY(-4px) scale(1.04)}
+  .faq{display:grid;gap:12px;margin-top:28px;max-width:760px}
+  .faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+  .faq summary{cursor:pointer;font-weight:700;font-size:1.05rem;list-style:none;display:flex;justify-content:space-between;gap:12px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";color:var(--accent);font-size:1.3rem;line-height:1}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{color:var(--muted);margin-top:10px}
   .store{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin:36px auto 0;max-width:760px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
   .store img{width:84px;height:84px;border-radius:18px}
   .store .info{flex:1;min-width:180px}
@@ -109,7 +121,7 @@
     <ul>
       <li><a href="#sacrificial-lamb">Sacrificial Lamb</a></li>
       <li><a href="#set-sail">Set Sail</a></li>
-      <li><a href="#about">About</a></li>
+      <li><a href="#faq">FAQ</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -120,6 +132,10 @@
     <img class="logo" src="assets/logo.png" alt="The Sleeping Fox logo" onerror="this.remove()">
     <h1>The Sleeping Fox</h1>
     <p>A one-person indie game studio.</p>
+    <div class="hero-games">
+      <a href="#sacrificial-lamb" title="Sacrificial Lamb"><img src="assets/sacrificial-lamb-icon.png" alt="Sacrificial Lamb"><span>Sacrificial Lamb</span></a>
+      <a href="#set-sail" title="Set Sail"><img src="assets/set-sail-icon.png" alt="Set Sail"><span>Set Sail</span></a>
+    </div>
   </div>
 </header>
 
@@ -199,15 +215,26 @@
   </div>
 </section>
 
-<!-- ===== ABOUT ===== -->
-<section id="about">
+<!-- ===== FAQ ===== -->
+<section id="faq">
   <div class="wrap">
-    <div class="eyebrow">About</div>
-    <h2>One developer, the whole game</h2>
-    <p class="lead">
-      The Sleeping Fox is Gal Milon. Every part of every game is made by one person:
-      code, 3D art, animation, VFX, and design.
-    </p>
+    <div class="eyebrow">FAQ</div>
+    <h2>Questions</h2>
+    <div class="faq">
+      <details>
+        <summary>Who's behind The Sleeping Fox?</summary>
+        <p>One person: Gal Milon. Every part of every game is made by me, including the code, 3D art, animation, VFX, and design.</p>
+      </details>
+      <details>
+        <summary>iOS when?</summary>
+        <p>I really want it, and it's going to happen. The more support my games get, the sooner I can bring them to iOS.
+          Playing, rating, and sharing them all help, and a Buy Me a Coffee link is coming soon.</p>
+      </details>
+      <details>
+        <summary>When is Sacrificial Lamb coming out?</summary>
+        <p>It's in active development right now. Keep an eye on this page for news.</p>
+      </details>
+    </div>
   </div>
 </section>
 
@@ -216,7 +243,7 @@
   <div class="wrap center">
     <div class="eyebrow">Contact</div>
     <h2>Get in touch</h2>
-    <p class="lead" style="margin:0 auto">For press, publishing, or anything else, email me.</p>
+    <p class="lead" style="margin:0 auto">Press, publishing, or just saying hi. I don't virtually bite.</p>
     <a class="btn" href="mailto:galmilon@gmail.com">galmilon@gmail.com</a>
   </div>
 </section>
