@@ -11,8 +11,8 @@
 <link rel="icon" href="assets/logo.png">
 <style>
   :root{
-    --bg:#0f0d14; --bg2:#17141f; --card:#1d1927; --line:#2c2639;
-    --text:#ece6f2; --muted:#a59cb3; --accent:#f08a3c; --accent2:#c9472f;
+    --bg:#1c1824; --bg2:#231e2d; --card:#2a2436; --line:#3a3248;
+    --text:#f2edf7; --muted:#b9b0c7; --accent:#f08a3c; --accent2:#c9472f;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
@@ -21,7 +21,7 @@
   a:hover{text-decoration:underline}
   .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
 
-  nav{position:sticky;top:0;z-index:10;background:rgba(15,13,20,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav{position:sticky;top:0;z-index:10;background:rgba(28,24,36,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
   nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
   .brand{display:flex;align-items:center;gap:10px;color:var(--text);font-weight:700;letter-spacing:.3px}
   .brand img{height:32px;width:32px;object-fit:contain}
@@ -29,7 +29,7 @@
   nav ul a{color:var(--muted)}
   nav ul a:hover{color:var(--text);text-decoration:none}
 
-  .hero{padding:96px 0 80px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#2a1d2e 0%,var(--bg) 65%)}
+  .hero{padding:96px 0 80px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#3a2a33 0%,var(--bg) 70%)}
   .hero img.logo{width:192px;height:192px;object-fit:contain;margin-bottom:24px;image-rendering:pixelated}
   .brand img{image-rendering:pixelated}
   .tagline{font-size:clamp(1.3rem,3vw,1.7rem);font-weight:700;line-height:1.35;max-width:720px;margin:8px 0 18px}
@@ -72,8 +72,18 @@
 
   footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:.9rem;text-align:center}
 
+  /* Per-game themes */
+  .theme-lamb{--accent:#e0473f;--accent2:#b3261e;--card:#33191d;--line:#4f2a2f;--muted:#cdb3b6;
+    background:linear-gradient(180deg,#2b1519 0%,#231216 100%)}
+  .theme-sail{--accent:#4aa8e8;--accent2:#2276b8;--card:#172a3d;--line:#28425c;--muted:#aec3d6;
+    background:linear-gradient(180deg,#14243a 0%,#101d2f 100%)}
+  .game-logo{display:block;width:min(640px,100%);height:auto;margin:0 auto}
+  .center{text-align:center}
+  .center .tagline{margin-left:auto;margin-right:auto}
+
   @media (max-width:720px){
-    nav ul{gap:14px;font-size:14px}
+    nav ul{gap:16px;font-size:14px}
+    .brand{font-size:0;gap:0}
     .split{grid-template-columns:1fr}
     section{padding:60px 0}
   }
@@ -101,18 +111,16 @@
 </header>
 
 <!-- ===== SACRIFICIAL LAMB ===== -->
-<section id="sacrificial-lamb">
+<section id="sacrificial-lamb" class="theme-lamb">
   <div class="wrap">
-    <!-- Game logo image will replace this heading -->
-    <h2>Sacrificial Lamb <span class="badge">Coming soon</span></h2>
-    <p class="tagline">You were sent here to become the strongest being alive.<br>
-      Fall short, and you're <em>just another sacrificial lamb.</em></p>
-    <p class="lead">
-      Fight your way through brutal battle maps and take every piece of loot you can carry.
-      Drag yourself back to the hub, heal, grow stronger, then go back in.
-      Each trip pushes you deeper, into harder maps, deadlier enemies,
-      and bosses that have already broken everyone sent before you.
-    </p>
+    <div class="center">
+      <img class="game-logo" src="assets/sacrificial-lamb-logo.png" alt="Sacrificial Lamb">
+      <span class="badge" style="margin:12px 0 0">Coming soon</span>
+    </div>
+    <div class="center">
+      <p class="tagline" style="text-transform:uppercase;letter-spacing:1px;margin-top:28px">You were sent here to become the strongest being alive.<br>
+        Fall short, and you're <em>just another sacrificial lamb.</em></p>
+    </div>
 
     <div class="video">
       <iframe src="https://www.youtube.com/embed/5LdbY0i7UiY" title="Sacrificial Lamb gameplay"
@@ -132,7 +140,7 @@
 </section>
 
 <!-- ===== RELEASED GAMES ===== -->
-<section id="games">
+<section id="games" class="theme-sail">
   <div class="wrap">
     <div class="eyebrow">Released</div>
     <div class="split">
