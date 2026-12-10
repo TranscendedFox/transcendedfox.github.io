@@ -57,34 +57,6 @@
   .socials.small{margin:0 0 14px}
   .socials.small a{width:40px;height:40px;border-radius:10px}
   .socials.small svg{width:18px;height:18px}
-  /* Sacrificial Lamb: blood red + gold */
-  .theme-lamb{position:relative;
-    background:radial-gradient(ellipse at 50% 0%,rgba(255,190,70,.13),transparent 55%),radial-gradient(ellipse at 0% 100%,rgba(200,20,30,.28),transparent 60%),linear-gradient(180deg,#2b1519 0%,#1f1014 100%)}
-  .theme-lamb::before,.theme-sail::before{content:"";position:absolute;left:0;right:0;top:-1px;height:3px}
-  .theme-lamb::before{background:linear-gradient(90deg,#7a0f16,#e0473f,#f5c451,#e0473f,#7a0f16)}
-  .theme-lamb .badge{background:linear-gradient(90deg,#b3261e,#d9952b);color:#fff}
-  .theme-lamb .tagline em{background:linear-gradient(90deg,#f5c451,#ffe9a8,#e0a632);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .theme-lamb .card{border-color:#6b3a2a;background:linear-gradient(180deg,#3a1b20,#2c1418);box-shadow:inset 0 1px 0 rgba(245,196,81,.15)}
-  .theme-lamb .card h3{color:#f5c451}
-  .theme-lamb .video{border:2px solid #a8782c;box-shadow:0 0 0 4px rgba(179,38,30,.35),0 12px 40px rgba(0,0,0,.5)}
-  .theme-lamb .store{border-color:#8a5a26;background:linear-gradient(135deg,#3a1b20,#2a1316)}
-  .theme-lamb .store .btn.soon{background:linear-gradient(90deg,#b3261e,#c9892a)}
-
-  /* Set Sail: sea blue + ship wood + white foam + sunny gold */
-  .theme-sail{position:relative;
-    background:radial-gradient(ellipse at 80% 0%,rgba(255,214,120,.16),transparent 50%),linear-gradient(180deg,#14385a 0%,#0f4a6e 55%,#0b3550 100%)}
-  .theme-sail::before{height:10px;top:-2px;background:radial-gradient(circle at 10px -2px,transparent 9px,#e9f6ff 10px,#e9f6ff 12px,transparent 13px) 0 0/20px 10px repeat-x;opacity:.75}
-  .theme-sail .badge.done{background:linear-gradient(90deg,#2f9be0,#4fd0ff);color:#06263d}
-  .theme-sail .tagline{color:#ffffff}
-  .theme-sail .tagline em{color:#ffc95c}
-  .theme-sail .card{background:linear-gradient(180deg,#8a5a34,#6e4526);border:2px solid #b8865a;box-shadow:inset 0 0 0 3px rgba(0,0,0,.12),0 8px 22px rgba(0,0,0,.35)}
-  .theme-sail .card h3{color:#ffe1a6}
-  .theme-sail .card p{color:#f3e4d2}
-  .theme-sail .video{border:3px solid #e9f6ff;box-shadow:0 12px 40px rgba(0,0,0,.45)}
-  .theme-sail .store{background:rgba(233,246,255,.08);border:2px solid rgba(233,246,255,.35)}
-  .theme-sail .store .btn{background:linear-gradient(90deg,#ffb53d,#ffd56a);color:#3b2208}
-  .theme-sail .stats b{color:#ffffff}
-
   /* qb: RGB theme */
   .theme-qb{--accent:#b98cff;--accent2:#6a3df0;--card:#1b1a2a;--line:#36325a;--muted:#b7b3d1;position:relative;
     background:radial-gradient(ellipse at 15% 0%,rgba(255,40,90,.18),transparent 55%),radial-gradient(ellipse at 85% 10%,rgba(40,140,255,.2),transparent 55%),radial-gradient(ellipse at 50% 100%,rgba(40,255,150,.14),transparent 60%),#15141f}
@@ -164,6 +136,34 @@
     .split{grid-template-columns:1fr}
     section{padding:60px 0}
   }
+  /* Sacrificial Lamb: blood red + gold */
+  .theme-lamb{position:relative;
+    background:radial-gradient(ellipse at 50% 0%,rgba(255,190,70,.13),transparent 55%),radial-gradient(ellipse at 0% 100%,rgba(200,20,30,.28),transparent 60%),linear-gradient(180deg,#2b1519 0%,#1f1014 100%)}
+  .theme-lamb::before,.theme-sail::before{content:"";position:absolute;left:0;right:0;top:-1px;height:3px}
+  .theme-lamb::before{background:linear-gradient(90deg,#7a0f16,#e0473f,#f5c451,#e0473f,#7a0f16)}
+  .theme-lamb .badge{background:linear-gradient(90deg,#b3261e,#d9952b);color:#fff}
+  .theme-lamb .tagline em{background:linear-gradient(90deg,#f5c451,#ffe9a8,#e0a632);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .theme-lamb .card{border-color:#7a5228;background:linear-gradient(180deg,#3a1b20,#2c1418);box-shadow:inset 0 1px 0 rgba(245,196,81,.15)}
+  .theme-lamb .card h3{color:#f5c451}
+  .theme-lamb .video{border:2px solid #a8782c;box-shadow:0 0 0 4px rgba(179,38,30,.35),0 12px 40px rgba(0,0,0,.5)}
+  .theme-lamb .store{border-color:#8a5a26;background:linear-gradient(135deg,#3a1b20,#2a1316)}
+  .theme-lamb .store .btn.soon{background:linear-gradient(90deg,#b3261e,#c9892a)}
+
+  /* Set Sail: sea blue + ship wood + white foam + sunny gold */
+  .theme-sail{position:relative;
+    background:radial-gradient(ellipse at 80% 0%,rgba(255,214,120,.16),transparent 50%),linear-gradient(180deg,#14385a 0%,#0f4a6e 55%,#0b3550 100%)}
+  .theme-sail::before{height:10px;top:-2px;background:radial-gradient(circle at 10px -2px,transparent 9px,#e9f6ff 10px,#e9f6ff 12px,transparent 13px) 0 0/20px 10px repeat-x;opacity:.75}
+  .theme-sail .badge.done{background:linear-gradient(90deg,#2f9be0,#4fd0ff);color:#06263d}
+  .theme-sail .tagline{color:#ffffff}
+  .theme-sail .tagline em{color:#ffc95c}
+  .theme-sail .card{background:linear-gradient(180deg,#8a5a34,#6e4526);border:2px solid #b8865a;box-shadow:inset 0 0 0 3px rgba(0,0,0,.12),0 8px 22px rgba(0,0,0,.35)}
+  .theme-sail .card h3{color:#ffe1a6}
+  .theme-sail .card p{color:#f3e4d2}
+  .theme-sail .video{border:3px solid #e9f6ff;box-shadow:0 12px 40px rgba(0,0,0,.45)}
+  .theme-sail .store{background:rgba(233,246,255,.08);border:2px solid rgba(233,246,255,.35)}
+  .theme-sail .store .btn{background:linear-gradient(90deg,#ffb53d,#ffd56a);color:#3b2208}
+  .theme-sail .stats b{color:#ffffff}
+
 </style>
 </head>
 <body>
