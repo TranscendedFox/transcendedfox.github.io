@@ -57,6 +57,24 @@
   .socials.small{margin:0 0 14px}
   .socials.small a{width:40px;height:40px;border-radius:10px}
   .socials.small svg{width:18px;height:18px}
+  /* qb: RGB theme */
+  .theme-qb{--accent:#b98cff;--accent2:#6a3df0;--card:#1b1a2a;--line:#36325a;--muted:#b7b3d1;position:relative;
+    background:radial-gradient(ellipse at 15% 0%,rgba(255,40,90,.18),transparent 55%),radial-gradient(ellipse at 85% 10%,rgba(40,140,255,.2),transparent 55%),radial-gradient(ellipse at 50% 100%,rgba(40,255,150,.14),transparent 60%),#15141f}
+  .theme-qb::before{content:"";position:absolute;left:0;right:0;top:-1px;height:3px;background:linear-gradient(90deg,#ff2d55,#ffcc00,#2dff8a,#2d9cff,#b04dff,#ff2d55);background-size:200% 100%;animation:rgb 6s linear infinite}
+  .qb-logo{font-size:clamp(4.5rem,14vw,8rem);font-weight:900;letter-spacing:-4px;line-height:1;margin:0;
+    background:linear-gradient(90deg,#ff2d55,#ffcc00,#2dff8a,#2d9cff,#b04dff,#ff2d55);background-size:200% 100%;
+    -webkit-background-clip:text;background-clip:text;color:transparent;animation:rgb 6s linear infinite}
+  .qb-sub{color:var(--muted);text-transform:uppercase;letter-spacing:4px;font-size:.85rem;font-weight:700;margin-top:6px}
+  .theme-qb .tagline em{background:linear-gradient(90deg,#ff2d55,#2d9cff,#2dff8a);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .theme-qb .card{border-image:linear-gradient(135deg,#ff2d55,#2dff8a,#2d9cff) 1;border-width:1px;border-style:solid;border-radius:0}
+  .qb-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:760px;margin:36px auto 0;text-align:center}
+  .qb-stats div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 12px}
+  .qb-stats b{display:block;font-size:2.4rem;line-height:1.1;font-weight:900}
+  .qb-stats div:nth-child(1) b{color:#ff4d6d}.qb-stats div:nth-child(2) b{color:#3dff9a}.qb-stats div:nth-child(3) b{color:#4dabff}
+  .qb-stats span{color:var(--muted);font-size:.9rem}
+  .theme-qb .store .btn{background:linear-gradient(90deg,#ff2d55,#b04dff,#2d9cff);color:#fff}
+  @keyframes rgb{to{background-position:200% 0}}
+  @media (prefers-reduced-motion:reduce){.qb-logo,.theme-qb::before{animation:none}}
   .store{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin:36px auto 0;max-width:760px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
   .store img{width:84px;height:84px;border-radius:18px}
   .store .info{flex:1;min-width:180px}
@@ -128,6 +146,7 @@
     <ul>
       <li><a href="#sacrificial-lamb">Sacrificial Lamb</a></li>
       <li><a href="#set-sail">Set Sail</a></li>
+      <li><a href="#qb">qb</a></li>
       <li><a href="#faq">FAQ</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -142,6 +161,7 @@
     <div class="hero-games">
       <a href="#sacrificial-lamb" title="Sacrificial Lamb"><img src="assets/sacrificial-lamb-icon.png" alt="Sacrificial Lamb"><span>Sacrificial Lamb</span></a>
       <a href="#set-sail" title="Set Sail"><img src="assets/set-sail-icon.png" alt="Set Sail"><span>Set Sail</span></a>
+      <a href="#qb" title="qb"><img src="assets/qb-icon.png" alt="qb" onerror="this.onerror=null;this.src='https://play-lh.googleusercontent.com/w8exWPJai3wrlS1VikfHOeXN9Bz-YFr2R7wobQFeQZMIzY3-QvgtzXtkhAXkH1qfz6XETErnAB671ldMCTU-=w256-h256'"><span>qb</span></a>
     </div>
   </div>
 </header>
@@ -222,6 +242,46 @@
   </div>
 </section>
 
+<!-- ===== QB ===== -->
+<section id="qb" class="theme-qb">
+  <div class="wrap">
+    <div class="center">
+      <h2 class="qb-logo">qb</h2>
+      <div class="qb-sub">Infinite Cube Puzzles</div>
+      <span class="badge done" style="margin:16px 0 0">Released</span>
+    </div>
+    <div class="center">
+      <p class="tagline" style="text-transform:uppercase;letter-spacing:1px;margin-top:28px">The levels never end. Your moves do.<br>
+        <em>Most players never make it past level 9.</em></p>
+    </div>
+
+    <div class="qb-stats">
+      <div><b>&infin;</b><span>levels</span></div>
+      <div><b>9</b><span>where most players stop</span></div>
+      <div><b>178</b><span>highest level ever reached</span></div>
+    </div>
+
+    <div class="grid g3">
+      <div class="card"><h3>Infinite puzzles</h3><p>A new cube puzzle every level, forever. You will never run out.</p></div>
+      <div class="card"><h3>Every move counts</h3><p>Your moves are limited. Plan the whole solve before you touch a single cube.</p></div>
+      <div class="card"><h3>Only gets harder</h3><p>Each level climbs higher than the last. How far can you get?</p></div>
+    </div>
+
+    <div class="store">
+      <img src="assets/qb-icon.png" alt="qb app icon" onerror="this.onerror=null;this.src='https://play-lh.googleusercontent.com/w8exWPJai3wrlS1VikfHOeXN9Bz-YFr2R7wobQFeQZMIzY3-QvgtzXtkhAXkH1qfz6XETErnAB671ldMCTU-=w256-h256'">
+      <div class="info">
+        <h3>qb on Google Play</h3>
+        <div class="stats">
+          <span><b id="qb-rating">4.5</b> ★ rating</span>
+          <span><b id="qb-reviews">11</b> reviews</span>
+          <span><b id="qb-installs">1K+</b> downloads</span>
+        </div>
+      </div>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.TheSleepingFox.qb" target="_blank" rel="noopener">Get it on Google Play</a>
+    </div>
+  </div>
+</section>
+
 <!-- ===== FAQ ===== -->
 <section id="faq">
   <div class="wrap">
@@ -273,6 +333,12 @@
     if (d.rating) document.getElementById('ss-rating').textContent = d.rating;
     if (d.reviews) document.getElementById('ss-reviews').textContent = d.reviews;
     if (d.installs) document.getElementById('ss-installs').textContent = d.installs;
+  }).catch(() => {});
+  fetch('assets/qb-stats.json', {cache:'no-cache'}).then(r => r.ok ? r.json() : null).then(d => {
+    if (!d) return;
+    if (d.rating) document.getElementById('qb-rating').textContent = d.rating;
+    if (d.reviews) document.getElementById('qb-reviews').textContent = d.reviews;
+    if (d.installs) document.getElementById('qb-installs').textContent = d.installs;
   }).catch(() => {});
   // Screenshot list: put files in assets/ and name them here
   const shots = [];
